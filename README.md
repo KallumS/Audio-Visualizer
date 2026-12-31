@@ -66,7 +66,15 @@ None of them flashes the whole window.
 
 ## Installing
 
-**REAPER 7**: copy the five files in `effects/` into one folder in REAPER's
+**REAPER 7**, with ReaPack: **Extensions > ReaPack > Import repositories…**,
+paste
+
+    https://raw.githubusercontent.com/KallumS/Audio-Visualizer/main/index.xml
+
+then **Extensions > ReaPack > Browse packages**, find **Audio Visualizer** and
+install it. Add **JS: Audio Visualizer** to a track's FX.
+
+By hand: copy the five files in `effects/` into one folder in REAPER's
 `Effects` folder (Options > Show REAPER resource path), then add **JS: Audio
 Visualizer** to a track's FX.
 

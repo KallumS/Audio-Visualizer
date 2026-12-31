@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ReaPack index for Audio Visualizer.
+
+  Add this repository in REAPER with Extensions > ReaPack > Import repositories,
+  pasting the raw URL of this file on the default branch:
+
+    https://raw.githubusercontent.com/KallumS/Audio-Visualizer/main/index.xml
+
+  Each <source> is pinned to a commit rather than a branch, so an installed
+  version is the exact set of files that was tested and cannot change
+  underneath anyone. Publishing a new version means adding a <version> block
+  with a fresh commit hash - never editing an existing one.
+
+  The five files are one package and install into one folder, because the
+  effect imports the other four from beside itself.
+
+  ReaPack keys an installed package by its NAME, so renaming the effect is
+  not an upgrade. Rename sparingly.
+-->
+<index version="1" name="Audio Visualizer">
+  <category name="Analysis">
+
+    <reapack name="Audio Visualizer.jsfx" type="effect" desc="Audio Visualizer">
+      <version name="1.0" author="kallums" time="2026-12-31T23:06:25Z">
+        <changelog><![CDATA[First release. Twenty-five visualizers drawn by code that move with the music on the track: waves, spectra, fireworks, a tunnel, a kaleidoscope, a city at night and more. Choose one, or let it change every few bars. Four colorings and twenty themes. The sound passes through untouched and without delay.]]></changelog>
+        <source main="main" file="Audio Visualizer.jsfx">https://raw.githubusercontent.com/KallumS/Audio-Visualizer/5a7918f0bf635b163eff1083e7e26304235dff32/effects/Audio%20Visualizer.jsfx</source>
+        <source file="av_listen.jsfx-inc">https://raw.githubusercontent.com/KallumS/Audio-Visualizer/5a7918f0bf635b163eff1083e7e26304235dff32/effects/av_listen.jsfx-inc</source>
+        <source file="av_look.jsfx-inc">https://raw.githubusercontent.com/KallumS/Audio-Visualizer/5a7918f0bf635b163eff1083e7e26304235dff32/effects/av_look.jsfx-inc</source>
+        <source file="av_ui.jsfx-inc">https://raw.githubusercontent.com/KallumS/Audio-Visualizer/5a7918f0bf635b163eff1083e7e26304235dff32/effects/av_ui.jsfx-inc</source>
+        <source file="av_visuals.jsfx-inc">https://raw.githubusercontent.com/KallumS/Audio-Visualizer/5a7918f0bf635b163eff1083e7e26304235dff32/effects/av_visuals.jsfx-inc</source>
+      </version>
+    </reapack>
+
+  </category>
+</index>

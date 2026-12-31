@@ -57,4 +57,4 @@ As the family: tests pass, raise `version:`, a decision record where a choice
 was made, the README and a session log; commit; then `index.xml` for ReaPack
 with every file pinned to that commit (Waveshape Drawer's is the pattern);
 Kalibre's `Engines/engines.json` and `VENDORED.md` get the same commit.
-**1.0 has no `index.xml` yet**: it needs the first commit.
+A new version is a new `<version>` block; never edit an old one.
