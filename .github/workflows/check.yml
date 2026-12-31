@@ -27,5 +27,5 @@ jobs:
       - name: The Live device
         run: |
           python3 ableton/kit/build.py ableton/device.json
-          git diff --exit-code ableton
+          git diff --exit-code -- ableton
           node --test ableton/tests/test_device.js
