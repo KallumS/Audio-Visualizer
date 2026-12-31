@@ -58,3 +58,10 @@ was made, the README and a session log; commit; then `index.xml` for ReaPack
 with every file pinned to that commit (Waveshape Drawer's is the pattern);
 Kalibre's `Engines/engines.json` and `VENDORED.md` get the same commit.
 A new version is a new `<version>` block; never edit an old one.
+
+## The Live device (this branch)
+
+`ableton/`: `device.json`, `actions.js` (the ring, from gen~'s buffer~ to the
+window), `look.js` (Live's colours), and the family's kit in `ableton/kit/`,
+which is shared by every repo: never changed here. After any change to
+`effects/`, build and test (`ableton/README.md`). The built files are kept.

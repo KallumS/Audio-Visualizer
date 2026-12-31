@@ -1,0 +1,31 @@
+{
+  "name": "Audio Visualizer",
+  "slug": "AudioVisualizer",
+  "kind": "audio",
+  "template": "jsfx_audio",
+  "width": 260,
+  "hello": "Show Window opens the pictures.",
+  "device": {
+    "main": "Audio Visualizer.jsfx",
+    "audio": true
+  },
+  "files": {
+    "Audio Visualizer.jsfx": "../effects/Audio Visualizer.jsfx",
+    "av_listen.jsfx-inc": "../effects/av_listen.jsfx-inc",
+    "av_look.jsfx-inc": "../effects/av_look.jsfx-inc",
+    "av_visuals.jsfx-inc": "../effects/av_visuals.jsfx-inc",
+    "av_ui.jsfx-inc": "../effects/av_ui.jsfx-inc"
+  },
+  "buttons": [],
+  "scripts": [
+    "kit/palette.js",
+    "kit/runtime/jsfx.js",
+    "kit/gfx.js",
+    "kit/live.js",
+    "actions.js",
+    "kit/jsfx_device.js",
+    "look.js"
+  ],
+  "memory": "buffer",
+  "buffer_samples": 65536
+}
