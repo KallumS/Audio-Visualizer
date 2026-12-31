@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+tools/build/
+node_modules/
+.DS_Store
+.claude/
