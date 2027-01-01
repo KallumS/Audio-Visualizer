@@ -58,3 +58,8 @@ was made, the README and a session log; commit; then `index.xml` for ReaPack
 with every file pinned to that commit (Waveshape Drawer's is the pattern);
 Kalibre's `Engines/engines.json` and `VENDORED.md` get the same commit.
 A new version is a new `<version>` block; never edit an old one.
+
+## Where it stands
+
+What is left is at the end of the newest log in `docs/sessions/`; the first
+session's chat is beside it.
